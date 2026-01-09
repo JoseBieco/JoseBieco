@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="https://github.com/JoseBieco">
-    <img src="https://github-readme-stats.vercel.app/api?username=JoseBieco&show_icons=true&theme=gotham&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de JoseBieco" height="160em" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseBieco&layout=compact&langs_count=7&theme=gotham" alt="Top Linguagens de JoseBieco" height="160em" />
+    <img src="https://github-readme-stats.vercel.app/api?username=JoseBieco&show_icons=true&theme=gotham&include_all_commits=true&count_private=true&cache_seconds=86400" alt="Estatísticas do GitHub de JoseBieco" height="160em" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseBieco&layout=compact&langs_count=7&theme=gotham&cache_seconds=86400" alt="Top Linguagens de JoseBieco" height="160em" />
   </a>
 </p>
 
